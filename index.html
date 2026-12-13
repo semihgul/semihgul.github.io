@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Semih Gül — Game Developer, 3D Artist &amp; Indie App Builder</title>
+  <meta
+    name="description"
+    content="Semih Gül'ün kişisel portfolyosu: Unreal Engine &amp; Unity oyun geliştirme, Blender 3D ürün görselleştirme ve React Native mobil uygulamalar."
+  />
+  <meta property="og:title" content="Semih Gül — Portfolio" />
+  <meta
+    property="og:description"
+    content="Game Developer, 3D Artist &amp; Indie App Builder. Seçilmiş çalışmalar ve projeler."
+  />
+  <meta property="og:image" content="./assets/images/zdefter-poster.jpg" />
+  <meta property="og:url" content="https://semihgul.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#F4F4F5" />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318181B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='system-ui,-apple-system,sans-serif' font-weight='800' font-size='26' letter-spacing='-1'%3ESG%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <!-- Sticky Top Navigation -->
+  <header class="nav" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Semih Gül Ana Sayfa">
+        <span class="brand-mark" aria-hidden="true">SG</span>
+        <span class="brand-name">Semih Gül</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects" data-i18n="nav.projects">Projeler</a>
+        <a href="#visuals" data-nav-visuals data-i18n="nav.visuals">3D Vitrin</a>
+        <a href="#about" data-i18n="nav.about">Hakkımda</a>
+        <a href="#recognition" data-i18n="nav.recognition">Ödüller &amp; Jam</a>
+        <a href="#contact" data-i18n="nav.contact">İletişim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="tr" aria-pressed="true">TR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta" data-i18n="nav.cta">İletişime Geç</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Menüyü aç"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#projects" data-i18n="nav.projects">Projeler</a>
+        <a href="#visuals" data-nav-visuals data-i18n="nav.visuals">3D Vitrin</a>
+        <a href="#about" data-i18n="nav.about">Hakkımda</a>
+        <a href="#recognition" data-i18n="nav.recognition">Ödüller &amp; Jam</a>
+        <a href="#contact" data-i18n="nav.contact">İletişim</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.status">İşbirliği ve yeni projelere açık</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero.title">
+            Oyunlar, 3D dünyalar ve sade ürünler tasarlıyorum.
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Ben <strong>Semih Gül</strong> — Unreal Engine ve Unity ile oyun sistemleri, Blender ile ürün görselleştirme ve 3D sahneler, React Native ile yalın mobil uygulamalar geliştiren çok disiplinli bir üreticiyim.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.primaryCta">Projeleri İncele</a>
+            <a
+              href="https://github.com/semihgul"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <span>GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="btn btn-ghost copy-email-btn" data-email="semihgll@icloud.com">
+              <span class="copy-email-label" data-i18n="hero.copyEmail">E-postayı Kopyala</span>
+            </button>
+          </div>
+
+          <div class="hero-quicklinks" id="heroQuicklinks"></div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile overview">
+          <div class="profile-top">
+            <div class="avatar-frame">
+              <img
+                src="./assets/images/semih-avatar.jpg"
+                alt="Semih Gül"
+                width="160"
+                height="160"
+                loading="eager"
+              />
+            </div>
+            <div class="profile-meta">
+              <p class="profile-name">Semih Gül</p>
+              <p class="profile-role" data-i18n="hero.cardRole">Game Dev · 3D Artist · Indie Builder</p>
+              <p class="profile-handle">@semihgul</p>
+            </div>
+          </div>
+
+          <div class="profile-metrics" id="profileMetrics"></div>
+
+          <div class="profile-stack">
+            <span class="chip">Unreal Engine</span>
+            <span class="chip">Unity · C#</span>
+            <span class="chip">Blender Cycles</span>
+            <span class="chip">React Native</span>
+            <span class="chip">Substance</span>
+            <span class="chip">GDD &amp; Narrative</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Domains / Capabilities Strip -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="domains-grid" id="domainsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Selected Works & Archive -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="projects.eyebrow">SEÇİLMİŞ İŞLER &amp; ARŞİV</p>
+            <h2 class="section-title" data-i18n="projects.title">Projeler</h2>
+            <p class="section-desc" data-i18n="projects.desc">
+              GitHub'daki canlı projeler, oyun prototipleri, mobil uygulamalar ve 3D görselleştirme çalışmaları. Detaylar için kartlara tıklayabilirsin.
+            </p>
+          </div>
+
+          <div class="filter-bar" id="filterBar" role="tablist" aria-label="Proje kategorileri"></div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3D & Visual Lookbook -->
+    <section class="section section-surface" id="visuals">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="visuals.eyebrow">3D &amp; GÖRSELLEŞTİRME</p>
+            <h2 class="section-title" data-i18n="visuals.title">3D Vitrin</h2>
+            <p class="section-desc" data-i18n="visuals.desc">
+              Blender Cycles ürün sahneleri, ışık/kostik denemeleri, karakter &amp; heykel çalışmaları ve Unreal Engine prosedürel ortam kareleri.
+            </p>
+          </div>
+          <a
+            href="https://artstation.com/semihgul"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary btn-sm"
+            data-i18n="visuals.artstation"
+          >
+            ArtStation Profili ↗
+          </a>
+        </div>
+
+        <div class="lookbook-grid" id="lookbookGrid"></div>
+      </div>
+    </section>
+
+    <!-- About & Toolkit -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow" data-i18n="about.eyebrow">HAKKIMDA</p>
+          <h2 class="section-title" data-i18n="about.title">Kod, 3D sanat ve anlatının kesişiminde.</h2>
+          <div class="about-paragraphs" id="aboutParagraphs"></div>
+        </div>
+
+        <div class="toolkit-card">
+          <div class="toolkit-head">
+            <p class="eyebrow" data-i18n="about.stackEyebrow">ARAÇ SETİ</p>
+            <h3 class="toolkit-title" data-i18n="about.stackTitle">Kullandığım Teknolojiler</h3>
+          </div>
+          <div class="toolkit-groups" id="toolkitGroups"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recognition, Certificates & Game Jams -->
+    <section class="section section-surface" id="recognition">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="recognition.eyebrow">ÖDÜLLER, SERTİFİKALAR &amp; JAM</p>
+            <h2 class="section-title" data-i18n="recognition.title">Deneyim ve Etkinlikler</h2>
+            <p class="section-desc" data-i18n="recognition.desc">
+              Kuluçka programları, 48 saatlik game jam maratonları ve eğitim sertifikaları.
+            </p>
+          </div>
+        </div>
+
+        <div class="recognition-grid" id="recognitionGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-main">
+            <p class="eyebrow" data-i18n="contact.eyebrow">İLETİŞİM</p>
+            <h2 class="contact-title" data-i18n="contact.title">Birlikte yeni bir şey üretelim.</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              Oyun geliştirme, 3D ürün görselleştirme, mobil uygulama veya freelance işbirlikleri için bana doğrudan ulaşabilirsin.
+            </p>
+            <div class="contact-cta-row">
+              <a href="mailto:semihgll@icloud.com" class="btn btn-primary">
+                <span>semihgll@icloud.com</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <button type="button" class="btn btn-secondary copy-email-btn" data-email="semihgll@icloud.com">
+                <span class="copy-email-label" data-i18n="contact.copyBtn">Adresi Kopyala</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-links" id="contactLinks"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-mark brand-mark-sm" aria-hidden="true">SG</span>
+        <div>
+          <p class="footer-name">Semih Gül</p>
+          <p class="footer-sub" data-i18n="footer.sub">semihgul.github.io · Static &amp; Fast</p>
+        </div>
+      </div>
+
+      <div class="footer-links" id="footerLinks">
+        <a href="https://semihgul.github.io/z-defter/" target="_blank" rel="noopener noreferrer">Z Defter</a>
+        <a href="https://github.com/semihgul" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top" data-i18n="footer.top">Yukarı ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="document">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Kapat">×</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Full-screen Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Görsel önizleme">
+    <button type="button" class="lightbox-close" id="lbClose" aria-label="Kapat">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lbPrev" aria-label="Önceki">‹</button>
+    <figure class="lightbox-stage">
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lbNext" aria-label="Sonraki">›</button>
+  </div>
+
+  <!-- Copy Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
